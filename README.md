@@ -8,6 +8,14 @@ A one-line roast of a codebase, printed by a tiny TypeScript program. Entered fo
 
 > My codebase is like a haunted house: every room was built by someone who left, and the ghosts are all named "TODO".
 
+## Why this line
+
+Every old codebase is a house full of rooms nobody remembers building. The people who wrote each module have moved on, so no one alive can explain why a room is shaped the way it is — you just learn not to open certain doors. And the ghosts are the `TODO` comments they left behind: promises to come back and fix things, still floating around years later, rattling every time you touch the code near them. The roast lands because every developer has walked into that house and met those ghosts.
+
+## How it works
+
+There is exactly one statement: a single `console.log` that prints the roast. No dependencies, no arguments, no configuration. `main.ts` holds the line and nothing else — run it and the roast appears on stdout, then the program exits.
+
 ## Run it
 
 ```sh
